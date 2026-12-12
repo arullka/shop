@@ -1,0 +1,124 @@
+:root {
+    --light-green: #C2EFD4;
+    --dark-green: #224F34;
+    --bright-green: #6BC785;
+    --margin-header: 184px;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.container {
+    width: 1377px;
+    /* background-color: blueviolet; */
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-family: 'Rufina';
+    font-size: 86px;
+}
+
+h2 {
+    font-family: 'Roboto';
+    font-size: 64px;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    /* justify-content: space-around; */
+    background-color: var(--light-green);
+    /* padding-top: 55px; */
+    height: 160px;
+    color: var(--dark-green);
+}
+
+.header-content {
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: 57px;
+    font-size: 22px;
+    margin-right: var(--margin-header);
+    /* margin-left: var(--margin-header); */
+    margin-left: calc(var(--margin-header) * 2 + 9px);
+}
+
+.shopping {
+    display: flex;
+    gap: 59px;
+    font-size: 20px;
+}
+
+.btn__clear {
+    display: inline-block;
+    border: 2px solid var(--dark-green);
+    padding: 11px 41px;
+}
+
+
+.main {
+    /* display: flex;
+    justify-content: center; */
+} 
+
+.about {
+    display: flex;
+    justify-content: center;
+    background-color: var(--light-green);
+    color: var(--dark-green);
+}
+
+.about-content {
+    display: flex;
+}
+
+.about-content__text {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    gap: 54px;
+}
+
+.btn__green {
+    display: inline-block;
+    padding: 22px 60px;
+    background-color: var(--dark-green);
+    color: white;
+}
+
+.about-content__photo {
+    background-color: var(--bright-green);
+    border-radius: 141px 45px 150px 82px;
+    width: 570px;
+    height: 717px;
+}
+
+.bestsel {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    color: var(--dark-green);
+}
+
+.bestsel-content {
+    text-align: center;
+}
