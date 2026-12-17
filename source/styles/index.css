@@ -1,10 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&family=Rufina:wght@400;700&display=swap');
+
+
 :root {
     --light-green: #C2EFD4;
     --dark-green: #224F34;
     --bright-green: #6BC785;
     --margin-header: 184px;
 }
-
 
 * {
     margin: 0;
@@ -13,7 +15,7 @@
 }
 
 body {
-    font-family: 'Poppins';
+    font-family: 'Poppins', sans-serif;
     font-weight: 500;
     font-size: 24px;
 }
@@ -25,32 +27,36 @@ body {
 
 a {
     text-decoration: none;
+    letter-spacing: 0px;
 }
 
 h1 {
-    font-family: 'Rufina';
+    font-family: 'Rufina', sans-serif;
     font-size: 86px;
+    font-weight: 700;
 }
 
 h2 {
-    font-family: 'Roboto';
+    font-family: 'Roboto Slab', sans-serif;
     font-size: 64px;
+    font-weight: 500;
 }
 
+
+/* HEADER */
 .header {
     display: flex;
     justify-content: center;
-    /* justify-content: space-around; */
     background-color: var(--light-green);
-    /* padding-top: 55px; */
     height: 160px;
     color: var(--dark-green);
 }
 
-.header-content {
+.header__content {
     display: flex;
     height: 100%;
     align-items: center;
+    /* justify-content: space-around; */
 }
 
 .nav {
@@ -62,8 +68,14 @@ h2 {
     margin-left: calc(var(--margin-header) * 2 + 9px);
 }
 
+.nav a {
+    font-size: 22px;
+}
+
 .shopping {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 59px;
     font-size: 20px;
 }
@@ -72,30 +84,46 @@ h2 {
     display: inline-block;
     border: 2px solid var(--dark-green);
     padding: 11px 41px;
+    border-radius: 3px;
+    font-family: 'Poppins';
+    font-size: 20px;
+    font-weight: 500;
+    background-color: transparent;
+    cursor: pointer;
 }
 
 
-.main {
-    /* display: flex;
-    justify-content: center; */
-} 
-
-.about {
+/* SECTION HERO */
+.hero {
     display: flex;
     justify-content: center;
     background-color: var(--light-green);
     color: var(--dark-green);
 }
 
-.about-content {
+.hero__content {
     display: flex;
+    padding-block: 96px 229px;
+    position: relative;
+    /* background-color: aqua; */
 }
 
-.about-content__text {
+.hero__content-info {
     display: flex;
     height: 100%;
     flex-direction: column;
+    align-items: flex-start;
     gap: 54px;
+}
+
+.hero__content-info p {
+    line-height: 220%;
+}
+
+.hero__content-info__text {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
 }
 
 .btn__green {
@@ -103,15 +131,21 @@ h2 {
     padding: 22px 60px;
     background-color: var(--dark-green);
     color: white;
+    font-size: 20px;
 }
 
-.about-content__photo {
+.hero__content-photo {
     background-color: var(--bright-green);
     border-radius: 141px 45px 150px 82px;
     width: 570px;
     height: 717px;
+    position: absolute;
+    top: 74px;
+    right: 0;
 }
 
+
+/* SECTION BEST SELLING */
 .bestsel {
     display: flex;
     justify-content: center;
@@ -119,6 +153,21 @@ h2 {
     color: var(--dark-green);
 }
 
-.bestsel-content {
+.bestsel__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
+    padding-block: 114px 185px;
+}
+
+.bestsel__content-text {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+}
+
+.bestsel__content-text p {
+    font-size: 22px;
+    font-weight: 500;
 }
