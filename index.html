@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rivo</title>
     <link rel="stylesheet" href="source/styles/index.css" />
-    <link rel="stylesheet" href="source/styles/fonts.css"/>
+    <link rel="stylesheet" href="source/styles/fonts.css" />
   </head>
   <body>
     <header class="header">
       <div class="container">
         <div class="header__content">
-          <a class="logo" href="#"><img src="source/images/Rivo.png" alt="Rivo Logo"></a>
+          <a class="logo" href="#"
+            ><img src="source/images/Rivo.png" alt="Rivo Logo"
+          /></a>
           <nav class="nav">
             <a href="#">HOME</a>
-            <a href="#">SHOP</a>
+            <a href="#" class="nav__shop">SHOP</a>
             <a href="#">FEATURES</a>
-            <a href="#">CONTACT</a>
+            <a href="#" class="nav__contact">CONTACT</a>
           </nav>
           <div class="shopping">
-            <a href="#"
-              ><img src="source/images/shop-bag.png" alt="Shopping Bag"
-            /></a>
+            <img src="source/images/shop-bag.svg" alt="Shopping Bag" />
             <button class="btn__clear">LOGIN</button>
           </div>
         </div>
@@ -33,28 +33,235 @@
           <div class="hero__content">
             <div class="hero__content-info">
               <div class="hero__content-info__text">
-              <h1>Discover and <br> Find Your Own <br>Fashion!</h1>
-              <p> Explore our curated collection of stylish <br> clothing and accessories tailored to your <br> unique taste.</p>
+                <h1>
+                  Discover and <br />
+                  Find Your Own <br />Fashion!
+                </h1>
+                <p>
+                  Explore our curated collection of stylish <br />
+                  clothing and accessories tailored to your <br />
+                  unique taste.
+                </p>
               </div>
-              <a class="btn__green"href="#">EXPLORE NOW</a>
+              <a class="btn__green" href="#">EXPLORE NOW</a>
             </div>
             <div class="hero__content-photo">
-              <img src="source/images/front.png" alt="Front woman">
+              <img src="source/images/front.png" alt="Front woman" />
             </div>
           </div>
         </div>
       </section>
-       <section class="bestsel">
+      <section class="bestsel">
         <div class="container">
           <div class="bestsel__content">
             <div class="bestsel__content-text">
-            <h2>Best selling</h2>
-            <p>Get in on the trend with our curated selection of best-selling styles.</p>
+              <h2>Best selling</h2>
+              <p>
+                Get in on the trend with our curated selection of best-selling
+                styles.
+              </p>
             </div>
-            <div class="bestsel-content__cards">
-
+            <div class="bestsel__content-cards">
+              <div class="bestsel__card first">
+                <img class="bestsel__img-first"
+                  src="source/images/bestseller/1.png"
+                  alt="Regular Fit Long Sleeve Top"
+                />
+                <div class="bestsel__card-text">
+                  <p>Regular Fit Long Sleeve Top</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$38.99</p>
+                    <div class="card__rating">
+                      <span>5.0</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bestsel__card second">
+                <img class="bestsel__img-second"
+                  src="source/images/bestseller/2.png"
+                  alt="Black Crop Tailored Jacket"
+                />
+                <div class="bestsel__card-text">
+                  <p>Black Crop Tailored Jacket</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$62.99</p>
+                    <div class="card__rating">
+                      <span>4.9</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bestsel__card third">
+                <img class="bestsel__img-third"
+                  src="source/images/bestseller/3.png"
+                  alt="Textured Sunset Shirt"
+                />
+                <div class="bestsel__card-text">
+                  <p>Textured Sunset Shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$49.99</p>
+                    <div class="card__rating">
+                      <span>5.0</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-            <a class="btn__clear" href="#">See all &nbsp; &#8594;</a>
+            <a class="btn__clear-arrow" href="#"
+              >See all
+              <img class="arrow" src="source/images/arrow.svg" alt="Arrow"
+            /></a>
+          </div>
+        </div>
+      </section>
+      <section class="products">
+        <div class="container">
+          <div class="products__content">
+            <div class="products__content-text">
+              <h2>Our products</h2>
+              <nav>
+                <ul class="products__links">
+                  <li class="products__link"><a>SALE</a></li>
+                  <li class="products__link"><a>HOT</a></li>
+                  <li class="products__link"><a>NEW ARRIVALS</a></li>
+                  <li class="products__link"><a>ACCESSORIES</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="products__content-cards">
+              <div class="products__card first">
+                <img class="products__img-first"
+                  src="source/images/products/1.png"
+                  alt="Spread Collar Shirt"
+                />
+                <div class="products__card-text">
+                  <p>Spread Collar Shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$48.99</p>
+                    <div class="card__rating">
+                      <span>5.0</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card second">
+                <img class="products__img-second" 
+                  src="source/images/products/2.png"
+                  alt="White Solid Formal Shirt"
+                />
+                <div class="products__card-text">
+                  <p>White Solid Formal Shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$39.00</p>
+                    <div class="card__rating">
+                      <span>4.9</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card third">
+                <img class="products__img-third" 
+                  src="source/images/products/3.png"
+                  alt="Shine On Me Blouse"
+                />
+                <div class="products__card-text">
+                  <p>Shine On Me Blouse</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$42.99</p>
+                    <div class="card__rating">
+                      <span>4.8</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card forth">
+                <img class="products__img-forth" 
+                  src="source/images/products/4.png"
+                  alt="Gray Solid Padded Jacket"
+                />
+                <div class="products__card-text">
+                  <p>Gray Solid Padded Jacket</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$32.99</p>
+                    <div class="card__rating">
+                      <span>4.7</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card fifth">
+                <img class="products__img-fifth" 
+                  src="source/images/products/5.png"
+                  alt="Printed Loose T-shirt"
+                />
+                <div class="products__card-text">
+                  <p>Printed Loose T-shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$39.99</p>
+                    <div class="card__rating">
+                      <span>5.0</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card sixth">
+                <img class="products__img-sixth" 
+                  src="source/images/products/6.png"
+                  alt="Summer Wind Crop Shirt"
+                />
+                <div class="products__card-text">
+                  <p>Summer Wind Crop Shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$39.95</p>
+                    <div class="card__rating">
+                      <span>4.7</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card seventh">
+                <img class="products__img-seventh" 
+                  src="source/images/products/7.png"
+                  alt="Tailored Jacket"
+                />
+                <div class="products__card-text">
+                  <p>Tailored Jacket</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$46.00</p>
+                    <div class="card__rating">
+                      <span>4.9</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="products__card eighth">
+                <img class="products__img-eighth" 
+                  src="source/images/products/8.png"
+                  alt="Solid Round Neck T-shirt"
+                />
+                <div class="products__card-text">
+                  <p>Solid Round Neck T-shirt</p>
+                  <div class="card__price">
+                    <p class="card__price-text">$36.00</p>
+                    <div class="card__rating">
+                      <span>5.0</span> 
+                      <img src="source/images/star.svg" alt="Rating star">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
