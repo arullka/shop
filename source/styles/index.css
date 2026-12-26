@@ -159,6 +159,17 @@ h2 {
     right: 0;
 }
 
+.hero__dots-top {
+    position: absolute;
+    right: 12px;
+    top: 155px;
+}
+
+.hero__dots-bottom {
+    position: absolute;
+    left: 24px;
+    top: 524px;
+}
 
 /* SECTION BEST SELLING */
 .bestsel {
